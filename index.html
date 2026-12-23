@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitrine Produtos em Alta</title>
+<meta name="description" content="Projeto pessoal que consulta tendências e mais vendidos do Mercado Livre e monta uma vitrine com links de afiliado.">
+<style>
+  :root { --fundo: #f6f7f4; --texto: #1d2b26; --suave: #55645e; --linha: #d5dcd7; --destaque: #0b6b4f; --papel: #ffffff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { max-width: 760px; margin: 0 auto; padding: 64px 20px 32px; }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 16px; text-wrap: balance; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 0 0 12px; }
+  header p { font-size: 1.15rem; margin: 0; max-width: 58ch; }
+  .estado { color: var(--destaque); font-weight: 600; margin-top: 16px; }
+  section { border-top: 1px solid var(--linha); padding: 32px 0; }
+  p { margin: 0 0 12px; }
+  ol, ul { margin: 0; padding-left: 1.3em; }
+  li { margin-bottom: 8px; }
+  .cartao { background: var(--papel); border: 1px solid var(--linha); border-radius: 10px; padding: 16px; display: grid; grid-template-columns: 120px 1fr; gap: 18px; align-items: center; max-width: 480px; }
+  .foto { aspect-ratio: 1; border-radius: 6px; background: var(--fundo); display: grid; place-items: center; color: var(--suave); font-size: .9rem; }
+  .cartao p { margin: 0; }
+  .cartao .nome { font-weight: 600; }
+  .cartao .menor, .nota { color: var(--suave); font-size: .92rem; }
+  .cartao .link { color: var(--destaque); font-weight: 600; margin-top: 8px; }
+  .nota { margin-top: 12px; }
+  footer { border-top: 1px solid var(--linha); padding-top: 24px; padding-bottom: 56px; color: var(--suave); font-size: .92rem; }
+  @media (max-width: 420px) { .cartao { grid-template-columns: 84px 1fr; gap: 14px; } header { padding-top: 40px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Vitrine Produtos em Alta</h1>
+  <p>Projeto pessoal que consulta as tendências e os mais vendidos do Mercado Livre e mostra os melhores em uma vitrine por categoria, com links de afiliado.</p>
+  <p class="estado">Em desenvolvimento. A vitrine ainda não está no ar.</p>
+</header>
+<main>
+  <section>
+    <h2>Como vai funcionar</h2>
+    <ol>
+      <li>Uma vez por dia, o aplicativo consulta a API oficial do Mercado Livre.</li>
+      <li>Ele lê as tendências e os mais vendidos de cada categoria e dá uma nota a cada produto.</li>
+      <li>A vitrine mostra os produtos com melhor nota, com filtros por categoria.</li>
+      <li>Quem se interessa abre o anúncio e compra direto no Mercado Livre.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Como cada produto vai aparecer</h2>
+    <div class="cartao">
+      <div class="foto">Foto</div>
+      <div>
+        <p class="nome">Nome do produto</p>
+        <p>Preço no anúncio</p>
+        <p class="menor">Data e hora da consulta</p>
+        <p class="link">Ver no Mercado Livre</p>
+      </div>
+    </div>
+    <p class="nota">Modelo ilustrativo, sem produto real. O preço pode mudar: vale sempre o que estiver no anúncio.</p>
+  </section>
+  <section>
+    <h2>Uso dos dados</h2>
+    <ul>
+      <li>O aplicativo só lê dados de produtos: nome, foto, preço e posição entre os mais vendidos.</li>
+      <li>Ele não cria nem altera anúncios, vendas ou contas.</li>
+      <li>Ele não acessa dados pessoais de compradores ou vendedores.</li>
+      <li>Esta página não tem formulários e não usa cookies próprios.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Links de afiliado</h2>
+    <p>A vitrine terá publicidade. Uma compra feita pelos links pode gerar comissão para quem os divulga.</p>
+    <p>No começo, o uso é pessoal. Mais adiante, um grupo pequeno de afiliados poderá usar a vitrine, cada um com a própria conta e os próprios links, conforme as regras do programa.</p>
+  </section>
+</main>
+<footer>
+  <p>Projeto independente, sem vínculo oficial com o Mercado Livre. As marcas citadas pertencem aos seus donos.</p>
+</footer>
+</body>
+</html>
